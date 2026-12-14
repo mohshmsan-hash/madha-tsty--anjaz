@@ -52,6 +52,30 @@
       "created_at": "2026-12-14T19:14:05.787Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "1049ab11-e7f6-4891-9d41-d114e41d22e1",
+      "role": "user",
+      "content": "ارسل لي رابط من خلاله ارى كيف كان انجازك ايها العبقري",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-14T19:23:10.401Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "9db28eed-2bf6-4b04-b700-227d8f3b46f5",
+      "role": "agent",
+      "content": "تفضل رابط المعاينة المباشر لتجربة **«وافي … سوقك الكافي»** الآن:\n\nhttps://antigravity.luch.dev/site/32ce7b93-70f8-45f0-97fe-1b62f789040d/2d444233420d1da5dd0adb5c/\n\nجرّب فيه:\n- تصفح **المتجر** بالترتيب العشوائي والفلاتر (الأقسام، السعر المزدوج، الألوان، المصدر).\n- **مبدّل البلد والعملة** في أعلى الصفحة (9 عملات خليجية وعربية + اليمن).\n- **البحث بالصورة** (أيقونة الكاميرا) و**البحث عن منتجات مشابهة** على كل بطاقة.\n- **ريلز وافي التفاعلي** و**مساعد وافي الذكي** في أسفل الشاشة.\n- **أسعار الجملة والكميات** داخل صفحة المنتج والسلة مع كود الخصم `WAFI10`.\n\nأعطني رأيك وأي تعديل تريده نطوّره فوراً!",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "1049ab11-e7f6-4891-9d41-d114e41d22e1",
+      "created_at": "2026-12-14T19:23:25.836Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
