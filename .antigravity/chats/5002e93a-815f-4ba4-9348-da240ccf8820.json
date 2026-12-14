@@ -4,5 +4,18 @@
   "createdAt": "2026-12-08T10:37:31.039Z",
   "filename": "5002e93a-815f-4ba4-9348-da240ccf8820.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "4f6c783b-122d-4f95-b3dc-39c2b7c4b71d",
+      "role": "user",
+      "content": "سوف ارفق لك رابط مهمتك هي الاستيعاب الكلي واستنساخ التجربة. ل وافي … سوقك الكافي الان فقط استوعب كل شيء وبعدين انت قرر ماذا عليك أن تفعل لاستنساخ التجربة \n\nhttps://qafelh.com/store?sort_by=rand&order=desc",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-14T19:00:44.278Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
